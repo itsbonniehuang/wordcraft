@@ -1,0 +1,10 @@
+{
+  "name": "WORDCRAFT",
+  "short_name": "WORDCRAFT",
+  "description": "An English word board game. Small letters. Big ideas.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#efe5d2",
+  "theme_color": "#1f4d3a",
+  "icons": [{ "src": "favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}

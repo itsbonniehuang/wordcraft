@@ -1,0 +1,27 @@
+{
+  "version": "1.0.0",
+  "built": "2026-12-22",
+  "totalWords": 107461,
+  "dropped": 17,
+  "levelCounts": {
+    "1": 1088,
+    "2": 3613,
+    "3": 6436,
+    "4": 31421,
+    "5": 64903
+  },
+  "formCounts": {
+    "b": 71529,
+    "p": 22631,
+    "v": 13146,
+    "d": 6305,
+    "c": 2389
+  },
+  "coreMeanings": 343,
+  "wordnetGlosses": 21960,
+  "sources": [
+    "SCOWL (Spell Checker Oriented Word Lists) by Kevin Atkinson, via npm wordlist-english 1.2.1, sizes 10-70",
+    "WordNet 3.0, Princeton University, via npm wordnet-db 3.1.14",
+    "WORDCRAFT core meanings (written for this game)"
+  ]
+}
